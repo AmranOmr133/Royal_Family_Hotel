@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Optimization -->
+    <title id="meta-title">فندق رويال فاملي | ملاذكم الفاخر في قلب صنعاء</title>
+    <meta name="description" id="meta-desc" content="استمتع بإقامة فاخرة وهادئة في فندق رويال فاملي في حي حدة بصنعاء. غرف وأجنحة عائلية فاخرة، مركز صحي، واي فاي مجاني، ومواقف سيارات آمنة. احجز الآن!">
+    <meta name="keywords" content="فندق رويال فاملي, فنادق صنعاء, فندق رويال فاملي حدة, حجز فندق في صنعاء, Royal Family Hotel Sanaa, Hadda hotels">
+    
+    <!-- Open Graph Metadata -->
+    <meta property="og:title" content="فندق رويال فاملي | ملاذكم الفاخر في قلب صنعاء">
+    <meta property="og:description" content="موقع الفندق الاستراتيجي في منطقة حدة الحيوية بالقرب من جسر المدينة بصنعاء. غرف فاخرة وخدمات متكاملة.">
+    <meta property="og:image" content="./download (1).jpg">
+    <meta property="og:type" content="website">
+    
+    <!-- Favicon (using logo) -->
+    <link rel="icon" type="image/jpeg" href="./download (1).jpg">
+    
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="#hero" class="logo">
+                    <img src="./download (1).jpg" alt="Logo Royal Family Hotel">
+                    <span class="gold-text" data-key="nav-brand">فندق رويال فاملي</span>
+                </a>
+                
+                <ul class="nav-links">
+                    <li><a href="#hero" data-key="nav-home">الرئيسية</a></li>
+                    <li><a href="#about" data-key="nav-about">عن الفندق</a></li>
+                    <li><a href="#services" data-key="nav-services">الخدمات</a></li>
+                    <li><a href="#reviews" data-key="nav-reviews">آراء العملاء</a></li>
+                    <li><a href="#gallery" data-key="nav-gallery">المعرض</a></li>
+                    <li><a href="#contact" data-key="nav-contact">التواصل</a></li>
+                </ul>
+                
+                <div class="nav-actions">
+                    <button class="lang-switch" id="lang-btn" onclick="toggleLanguage()">
+                        <!-- Globe icon SVG -->
+                        <svg class="svg-icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zm6.93 6h-2.95a15.65 15.65 0 0 0-1.38-3.56A8.03 8.03 0 0 1 18.92 8zM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96zM4.26 14C4.1 13.36 4 12.69 4 12s.1-1.36.26-2h3.38c-.08.66-.14 1.33-.14 2 0 .67.06 1.34.14 2H4.26zm.82 2h2.95c.18 1.25.65 2.45 1.38 3.56A8.03 8.03 0 0 1 5.08 16zm2.95-8H5.08a8.03 8.03 0 0 1 3.86-3.56C8.21 5.55 7.74 6.75 8.03 8zM12 19.96c-.83-1.2-1.48-2.53-1.91-3.96h3.82c-.43 1.43-1.08 2.76-1.91 3.96zM14.34 14H9.66c-.09-.66-.16-1.33-.16-2 0-.67.07-1.34.16-2h4.68c.09.66.16 1.33.16 2 0 .67-.07 1.34-.16 2zm.25 5.56c.73-1.11 1.2-2.31 1.38-3.56h2.95a8.03 8.03 0 0 1-3.86 3.56zM16.36 14c.08-.66.14-1.33.14-2 0-.67-.06-1.34-.14-2h3.38c.16.64.26 1.31.26 2s-.1 1.36-.26 2h-3.38z"/></svg>
+                        <span>English</span>
+                    </button>
+                    <button class="menu-toggle" id="menu-btn" onclick="toggleMenu()" aria-label="Menu toggle">
+                        <!-- Menu / Bars SVG -->
+                        <svg class="icon-bars" viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/></svg>
+                        <svg class="icon-close" viewBox="0 0 24 24" width="24" height="24" fill="currentColor" style="display:none;"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-bg" style="background-image: url('https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=1200&q=80');"></div>
+        <div class="hero-overlay"></div>
+        
+        <div class="hero-content">
+            <div class="hero-badge reveal">
+                <!-- Star SVG -->
+                <svg class="star-gold" viewBox="0 0 24 24" width="18" height="18" fill="#ffc107"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg class="star-gold" viewBox="0 0 24 24" width="18" height="18" fill="#ffc107"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg class="star-gold" viewBox="0 0 24 24" width="18" height="18" fill="#ffc107"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg class="star-gold" viewBox="0 0 24 24" width="18" height="18" fill="#ffc107"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <span data-key="hero-rating">تقييم 4.2 على الخرائط</span>
+            </div>
+            
+            <h1 class="gold-text reveal" data-key="hero-title">فندق رويال فاملي</h1>
+            <p class="reveal" data-key="hero-subtitle">ملاذكم الفاخر في قلب صنعاء - حيث تلتقي الأصالة بالفخامة والراحة المطلقة</p>
+            
+            <div class="hero-buttons reveal">
+                <a href="https://www.booking.com/searchresults.html?ss=Royal+Family+Hotel+Sana%27a" target="_blank" class="gold-btn">
+                    <!-- Book Icon SVG -->
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.1 0-1.99.9-1.99 2L3 20c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10zm0-12H5V6h14v2zm-7 5h5v5h-5z"/></svg>
+                    <span data-key="btn-book">احجز الآن</span>
+                </a>
+                <a href="tel:+967782412111" class="outline-btn">
+                    <!-- Phone Icon SVG -->
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                    <span data-key="btn-call">اتصل بنا</span>
+                </a>
+            </div>
+        </div>
+        
+        <a href="#about" class="scroll-indicator">
+            <span data-key="scroll-down">اكتشف المزيد</span>
+            <!-- Chevron Down SVG -->
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+        </a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <span class="about-tag reveal" data-key="about-tag">من نحن</span>
+                    <h3 class="gold-text reveal" data-key="about-title">موقع استراتيجي وفخامة لا تضاهى</h3>
+                    <p class="reveal" data-key="about-p1">يرحب بكم فندق رويال فاملي في واحد من أكثر المواقع حيوية وتميزاً في العاصمة صنعاء. نقع في منطقة حدة الراقية، بالقرب من جسر المدينة وشارع الصرمي، مما يجعلنا الخيار المثالي للمسافرين من أجل العمل أو السياحة العائلية والشبابية.</p>
+                    <p class="reveal" data-key="about-p2">نتميز بتقديم خدمة فندقية ذات طابع راقٍ يعكس كرم الضيافة اليمنية الأصيلة، مع لمسات عصرية فاخرة تضمن لكم إقامة مريحة لا تُنسى في غرفنا وأجنحتنا المتنوعة والمجهزة بأحدث وسائل الراحة.</p>
+                    
+                    <div class="about-stats reveal">
+                        <div class="stat-item">
+                            <span class="stat-num">4.2</span>
+                            <span class="stat-label" data-key="stat-rating">تقييم جوجل</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num" data-key="stat-rooms-num">+50</span>
+                            <span class="stat-label" data-key="stat-rooms">غرفة وجناح</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num">24/7</span>
+                            <span class="stat-label" data-key="stat-service">خدمة متواصلة</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-image reveal">
+                    <img src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=800&q=80" alt="Royal Family Hotel Room">
+                    <div class="about-image-overlay"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="gold-text" data-key="services-title">خدماتنا ومميزاتنا</h2>
+                <p data-key="services-subtitle">نسعى دائماً لتوفير أرقى الخدمات لضمان راحة وسلامة ضيوفنا الكرام</p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Suite Service -->
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <!-- Bed/Hotel SVG -->
+                        <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M7 13c1.66 0 3-1.34 3-3S8.66 7 7 7s-3 1.34-3 3 1.34 3 3 3zm12-6h-8v7H3V5H1v15h2v-3h18v3h2v-9c0-2.21-1.79-4-4-4z"/></svg>
+                    </div>
+                    <h3 data-key="srv1-title">أجنحة وغرف فاخرة</h3>
+                    <p data-key="srv1-desc">تصاميم راقية ومساحات واسعة تناسب العائلات والشباب، مجهزة بأثاث فاخر ومريح للغاية.</p>
+                </div>
+                
+                <!-- Wifi Service -->
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <!-- Wifi SVG -->
+                        <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M12 18c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm0-4c2.2 0 4.2-.9 5.7-2.3l-1.4-1.4c-1.1 1.1-2.6 1.7-4.3 1.7-1.7 0-3.2-.6-4.3-1.7L6.3 11.7c1.5 1.4 3.5 2.3 5.7 2.3zm0-5c3.9 0 7.4-1.6 9.9-4.1l-1.4-1.4c-2.1 2.1-5.1 3.5-8.5 3.5-3.4 0-6.4-1.4-8.5-3.5L2.1 4.9C4.6 7.4 8.1 9 12 9z"/></svg>
+                    </div>
+                    <h3 data-key="srv2-title">إنترنت واي فاي سريع مجاني</h3>
+                    <p data-key="srv2-desc">اتصال إنترنت عالي السرعة ومجاني متوفر في جميع أنحاء الفندق والغرف لتسهيل أعمالكم وتواصلكم.</p>
+                </div>
+                
+                <!-- Room Service -->
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <!-- Bell SVG -->
+                        <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M12 2c-4.97 0-9 4.03-9 9 0 .55.45 1 1 1h16c.55 0 1-.45 1-1 0-4.97-4.03-9-9-9zm0 2c3.48 0 6.36 2.54 6.91 5.9H5.09C5.64 6.54 8.52 4 12 4zm9 10H3c-1.1 0-2 .9-2 2v2c0 1.1.9 2 2 2h18c1.1 0 2-.9 2-2v-2c0-1.1-.9-2-2-2zm0 4H3v-2h18v2z"/></svg>
+                    </div>
+                    <h3 data-key="srv3-title">خدمة غرف 24 ساعة</h3>
+                    <p data-key="srv3-desc">فريق عمل مدرب ومستعد لتلبية جميع طلباتكم وتوفير سبل الراحة والنظافة على مدار الساعة.</p>
+                </div>
+                
+                <!-- Parking Service -->
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <!-- Parking SVG -->
+                        <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-6 9H9v-3h4c.83 0 1.5.67 1.5 1.5S13.83 12 13 12zm-4 2h2v3H9v-3z"/></svg>
+                    </div>
+                    <h3 data-key="srv4-title">مواقف سيارات آمنة</h3>
+                    <p data-key="srv4-desc">مواقف سيارات خاصة ومجانية لضيوف الفندق تحت حراسة أمنية مشددة على مدار اليوم.</p>
+                </div>
+                
+                <!-- Spa / Wellness Service -->
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <!-- Lotus SVG -->
+                        <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M12 2C11.5 4 10 7 7 9c-3 2-5 3-5 5s2 4 5 4c4 0 5-3 5-6 0 3 1 6 5 6 3 0 5-2 5-4s-2-3-5-5c-3-2-4.5-5-5-7z"/></svg>
+                    </div>
+                    <h3 data-key="srv5-title">مركز صحي وسبا</h3>
+                    <p data-key="srv5-desc">استرخ واستعد نشاطك مع مرافق الجاكوزي، الساونا، والحمام البخاري المجهزة بأعلى المعايير.</p>
+                </div>
+                
+                <!-- Security Service -->
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <!-- Shield SVG -->
+                        <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z"/></svg>
+                    </div>
+                    <h3 data-key="srv6-title">أمان وحراسة متكاملة</h3>
+                    <p data-key="srv6-desc">نظام أمني متكامل وكاميرات مراقبة وحراسة مستمرة لضمان سلامة وخصوصية جميع النزلاء.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Reviews Section -->
+    <section id="reviews" class="reviews">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="gold-text" data-key="reviews-title">آراء عملائنا الكرام</h2>
+                <p data-key="reviews-subtitle">بعض التقييمات والآراء الحقيقية من نزلاء الفندق على منصات الخرائط والحجوزات</p>
+            </div>
+            
+            <div class="reviews-container reveal">
+                <div class="reviews-slider" id="reviews-slider">
+                    <!-- Review 1 -->
+                    <div class="review-slide active">
+                        <div class="review-stars">
+                            <!-- Star SVGs -->
+                            <svg class="star-gold" viewBox="0 0 24 24" width="18" height="18" fill="#ffc107"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg class="star-gold" viewBox="0 0 24 24" width="18" height="18" fill="#ffc107"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg class="star-gold" viewBox="0 0 24 24" width="18" height="18" fill="#ffc107"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg class="star-gold" viewBox="0 0 24 24" width="18" height="18" fill="#ffc107"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg class="star-gold" viewBox="0 0 24 24" width="18" height="18" fill="#ffc107"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        </div>
+                        <p class="review-text" data-key="rev1-text">"موقع الفندق ممتاز جداً وهادئ في حي حدة الراقي، الغرف نظيفة والخدمة ممتازة ومستمرة على مدار الساعة، والتعامل من طاقم الاستقبال راقٍ جداً ويشعرك بالترحاب."</p>
+                        <div class="review-author">
+                            <span class="author-name" data-key="rev1-author">أحمد الشميري</span>
+                            <span class="author-title" data-key="rev-title-guest">نزيل عائلي</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Review 2 -->
+                    <div class="review-slide">
+                        <div class="review-stars">
+                            <svg class="star-gold" viewBox="0 0 24 24" width="18" height="18" fill="#ffc107"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg class="star-gold" viewBox="0 0 24 24" width="18" height="18" fill="#ffc107"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg class="star-gold" viewBox="0 0 24 24" width="18" height="18" fill="#ffc107"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg class="star-gold" viewBox="0 0 24 24" width="18" height="18" fill="#ffc107"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg class="star-gold" viewBox="0 0 24 24" width="18" height="18" fill="#ffc107"><path d="M22 9.24l-7.19-.62L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21 12 17.27 18.18 21l-1.63-7.03L22 9.24zM12 15.4V6.1l1.71 4.04 4.38.38-3.32 2.88.99 4.28L12 15.4z"/></svg>
+                        </div>
+                        <p class="review-text" data-key="rev2-text">"من أفضل الفنادق التي أقمت بها في صنعاء. المركز الصحي والسبا رائعان ومجهزان بالكامل، والواي فاي سريع جداً وساعدني في إنهاء أعمالي بدون انقطاع."</p>
+                        <div class="review-author">
+                            <span class="author-name" data-key="rev2-author">محمد الحبيشي</span>
+                            <span class="author-title" data-key="rev-title-business">مسافر عمل</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Review 3 -->
+                    <div class="review-slide">
+                        <div class="review-stars">
+                            <svg class="star-gold" viewBox="0 0 24 24" width="18" height="18" fill="#ffc107"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg class="star-gold" viewBox="0 0 24 24" width="18" height="18" fill="#ffc107"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg class="star-gold" viewBox="0 0 24 24" width="18" height="18" fill="#ffc107"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg class="star-gold" viewBox="0 0 24 24" width="18" height="18" fill="#ffc107"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg class="star-gold" viewBox="0 0 24 24" width="18" height="18" fill="#ffc107"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        </div>
+                        <p class="review-text" data-key="rev3-text">"إقامة مريحة جداً وهادئة ومناسبة للعائلات، النظافة ممتازة والمواقف آمنة وبها حراسة جيدة. أشكر جميع العاملين على بشاشتهم وحسن المعاملة."</p>
+                        <div class="review-author">
+                            <span class="author-name" data-key="rev3-author">أروى الصنعاني</span>
+                            <span class="author-title" data-key="rev-title-family">نزيل عائلي</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="slider-controls">
+                    <button class="slider-btn" onclick="prevReview()" aria-label="Previous Review">
+                        <!-- Chevron Right SVG -->
+                        <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
+                    </button>
+                    <button class="slider-btn" onclick="nextReview()" aria-label="Next Review">
+                        <!-- Chevron Left SVG -->
+                        <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="gold-text" data-key="gallery-title">معرض الصور</h2>
+                <p data-key="gallery-subtitle">ألقِ نظرة على الفخامة والراحة التي تنتظرك في فندق رويال فاملي</p>
+            </div>
+            
+            <div class="gallery-grid">
+                <!-- Gallery 1 -->
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=800&q=80" alt="Royal Suite">
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag" data-key="gal-suite-tag">الأجنحة</span>
+                        <h4 data-key="gal-suite-title">الجناح الملكي العائلي</h4>
+                    </div>
+                </div>
+                
+                <!-- Gallery 2 -->
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=800&q=80" alt="Main Lobby">
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag" data-key="gal-lobby-tag">الاستقبال</span>
+                        <h4 data-key="gal-lobby-title">صالة الاستقبال الفاخرة</h4>
+                    </div>
+                </div>
+                
+                <!-- Gallery 3 -->
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80" alt="Restaurant">
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag" data-key="gal-dining-tag">المطعم</span>
+                        <h4 data-key="gal-dining-title">صالة الطعام والمشروبات</h4>
+                    </div>
+                </div>
+                
+                <!-- Gallery 4 -->
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1560185127-6a2806647f81?auto=format&fit=crop&w=800&q=80" alt="Spa and Wellness">
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag" data-key="gal-spa-tag">السبا والنادي الصحي</span>
+                        <h4 data-key="gal-spa-title">غرف الساونا والجاكوزي</h4>
+                    </div>
+                </div>
+                
+                <!-- Gallery 5 -->
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=800&q=80" alt="Bathrooms">
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag" data-key="gal-bath-tag">الحمامات</span>
+                        <h4 data-key="gal-bath-title">حمامات الأجنحة المجهزة بالكامل</h4>
+                    </div>
+                </div>
+                
+                <!-- Gallery 6 -->
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=800&q=80" alt="Double Room">
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag" data-key="gal-room-tag">الغرف</span>
+                        <h4 data-key="gal-room-title">الغرف المزدوجة الفاخرة</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Us Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="gold-text" data-key="contact-title">اتصل بنا واحجز إقامتك</h2>
+                <p data-key="contact-subtitle">يسعدنا تواصلكم المباشر معنا أو زيارتنا في موقعنا بصنعاء حدة</p>
+            </div>
+            
+            <!-- Interactive Contact Cards Grid -->
+            <div class="contact-cards-grid">
+                <!-- Card 1: Address -->
+                <div class="contact-card reveal">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                    </div>
+                    <h3 data-key="card-address-title">العنوان الجغرافي</h3>
+                    <p data-key="card-address-desc">اليمن، صنعاء، حدة، جسر المدينة، شارع الصرمي.</p>
+                    <button class="card-action-btn" onclick="copyAddress(this)">
+                        <svg class="svg-icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/></svg>
+                        <span data-key="btn-copy-address">نسخ العنوان</span>
+                    </button>
+                </div>
+
+                <!-- Card 2: Contact Numbers -->
+                <div class="contact-card reveal">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                    </div>
+                    <h3 data-key="card-phone-title">أرقام التواصل والحجز</h3>
+                    <p dir="ltr">+967 782 412 111</p>
+                    <div class="card-actions-row">
+                        <a href="tel:+967782412111" class="card-action-btn">
+                            <span data-key="btn-call-direct">اتصل الآن</span>
+                        </a>
+                        <a href="https://wa.me/967782412111" target="_blank" class="card-action-btn wa-style">
+                            <span data-key="btn-chat-wa">واتساب</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 3: Booking.com -->
+                <div class="contact-card reveal">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.1 0-1.99.9-1.99 2L3 20c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10zm0-12H5V6h14v2zm-7 5h5v5h-5z"/></svg>
+                    </div>
+                    <h3 data-key="card-book-title">حجز مباشر سريع</h3>
+                    <p data-key="card-book-desc">عبر منصة بوكينج العالمية</p>
+                    <a href="https://www.booking.com/searchresults.html?ss=Royal+Family+Hotel+Sana%27a" target="_blank" class="card-action-btn book-style">
+                        <span data-key="btn-book-now">احجز الآن</span>
+                    </a>
+                </div>
+
+                <!-- Card 4: Directions -->
+                <div class="contact-card reveal">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M20.5 3l-.16.03L15 5.1L9 3L3.36 4.9c-.21.07-.36.25-.36.48V20.5c0 .28.22.5.5.5l.16-.03L9 18.9l6 2.1l5.64-1.9c.21-.07.36-.25.36-.48V3.5c0-.28-.22-.5-.5-.5zM15 19l-6-2.11V5l6 2.11V19z"/></svg>
+                    </div>
+                    <h3 data-key="card-map-title">الموقع والاتجاهات</h3>
+                    <p data-key="card-map-desc">عرض الموقع وتحديد الاتجاهات على خرائط Google</p>
+                    <a href="https://www.google.com/maps/place/%D9%81%D9%86%D8%AF%D9%82+%D8%B1%D9%88%D9%8A%D8%A7%D9%84+%D9%81%D8%A7%D9%85%D9%84%D9%8A+Royal+Family+Hotel%E2%80%AD/@15.3085115,44.1909596,17z/data=!4m20!1m10!3m9!1s0x1603c50060385f61:0xca7e6b2f56244694!2z2YHZhtiv2YIg2LHZiNmK2KfZhCDZgdin2YXZhNmKIFJveWFsIEZhbWlseSBIb3RlbA!5m2!4m1!1i2!8m2!3d15.3085115!4d44.1909596!16s%2Fg%2F11vs81ps7l!3m8!1s0x1603c50060385f61:0xca7e6b2f56244694!5m2!4m1!1i2!8m2!3d15.3085115!4d44.1909596!16s%2Fg%2F11vs81ps7l!18m1!1e1?entry=ttu&g_ep=EgoyMDI2MDcxMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="card-action-btn map-style">
+                        <span data-key="btn-get-directions">تحديد الاتجاهات</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Bottom Map and Form Grid -->
+            <div class="contact-grid">
+                <!-- Interactive Map Frame -->
+                <div class="map-wrapper reveal">
+                    <h3 class="gold-text map-header" data-key="map-title">موقعنا التفاعلي</h3>
+                    <div class="map-container">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3844.750860520668!2d44.1909596!3d15.3085115!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1603c50060385f61%3A0xca7e6b2f56244694!2z2YHZhtiv2YIg2LHZiNmK2KfZhCDZgdin2YXZhNmKIFJveWFsIEZhbWlseSBIb3RlbA!5e0!3m2!1sar!2sye!4v1721000000000!5m2!1sar!2sye" 
+                            width="100%" 
+                            height="100%" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+
+                <!-- Form Panel -->
+                <div class="contact-form-container reveal">
+                    <h3 class="gold-text form-panel-title" data-key="form-title">أرسل استفسارك</h3>
+                    <form class="contact-form" id="contact-form" onsubmit="handleFormSubmit(event)">
+                        <div class="form-group">
+                            <label for="name" data-key="lbl-name">الاسم الكامل</label>
+                            <input type="text" id="name" required placeholder="أدخل اسمك الكريم">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone" data-key="lbl-phone">رقم الهاتف</label>
+                            <input type="tel" id="phone" required placeholder="مثال: +967 7xx xxx xxx">
+                        </div>
+                        <div class="form-group">
+                            <label for="message" data-key="lbl-msg">رسالتك أو استفسارك</label>
+                            <textarea id="message" rows="5" required placeholder="كيف يمكننا مساعدتك؟"></textarea>
+                        </div>
+                        <button type="submit" class="gold-btn submit-btn">
+                            <!-- Paper plane SVG -->
+                            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
+                            <span data-key="btn-send">إرسال الاستفسار</span>
+                        </button>
+                        <div class="form-status" id="form-status"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating Social Menu / FAB -->
+    <div class="floating-social-menu" id="floating-menu">
+        <a href="https://wa.me/967782412111" target="_blank" class="fab-btn whatsapp" data-tooltip="واتساب">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.504-5.723-1.458L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.625 1.451 5.403.002 9.803-4.394 9.806-9.799.002-2.618-1.01-5.078-2.855-6.924C16.38 2.037 13.916.997 12.01.997c-5.41 0-9.81 4.399-9.813 9.805-.001 1.868.512 3.6 1.478 5.184l-.97 3.541 3.64-.954zm12.338-5.321c-.328-.165-1.942-.959-2.242-1.069-.3-.11-.518-.165-.736.165-.218.33-.843 1.069-1.033 1.289-.19.22-.38.247-.708.082-.328-.164-1.386-.51-2.64-1.627-.975-.87-1.633-1.946-1.824-2.275-.19-.33-.02-.508.145-.671.148-.147.328-.385.493-.578.164-.192.219-.33.328-.55.11-.22.055-.412-.028-.577-.082-.165-.736-1.771-1.002-2.413-.26-.622-.524-.537-.736-.548-.19-.01-.409-.012-.628-.012-.218 0-.573.082-.873.412-.3.33-1.145 1.117-1.145 2.723 0 1.605 1.168 3.159 1.33 3.378.163.22 2.298 3.51 5.568 4.92.778.337 1.384.537 1.858.689.782.248 1.493.213 2.055.129.627-.094 1.942-.794 2.215-1.564.272-.77.272-1.43.19-1.564-.083-.134-.301-.217-.63-.382z"/></svg>
+        </a>
+        <a href="https://www.facebook.com/p/%D9%81%D9%86%D8%AF%D9%82-%D8%B1%D9%88%D9%8A%D8%A7%D9%84-%D9%81%D8%A7%D9%85%D9%84%D9%8A-61557216770043/?locale=ar_AR" target="_blank" class="fab-btn facebook" data-tooltip="فيسبوك">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/royalfamily.hotel/?hl=ar" target="_blank" class="fab-btn instagram" data-tooltip="انستقرام">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204 0.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051C.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+        </a>
+        <a href="tel:+967782412111" class="fab-btn phone" data-tooltip="اتصال مباشر">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+        </a>
+        <button class="fab-main" id="fab-main-btn" onclick="toggleFloatingMenu()" aria-label="Toggle contact menu">
+            <svg class="icon-chat" viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M20 2H4c-1.1 0-1.99.9-1.99 2L2 22l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM6 9h12v2H6V9zm8 5H6v-2h8v2zm4-6H6V6h12v2z"/></svg>
+            <svg class="icon-close-fab" viewBox="0 0 24 24" width="26" height="26" fill="currentColor" style="display:none;"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-logo reveal">
+                <img src="./download (1).jpg" alt="Logo Footer">
+                <h3 class="gold-text" data-key="footer-brand">فندق رويال فاملي</h3>
+            </div>
+            
+            <ul class="footer-links reveal">
+                <li><a href="#hero" data-key="nav-home">الرئيسية</a></li>
+                <li><a href="#about" data-key="nav-about">عن الفندق</a></li>
+                <li><a href="#services" data-key="nav-services">الخدمات</a></li>
+                <li><a href="#reviews" data-key="nav-reviews">آراء العملاء</a></li>
+                <li><a href="#gallery" data-key="nav-gallery">المعرض</a></li>
+                <li><a href="#contact" data-key="nav-contact">التواصل</a></li>
+            </ul>
+            
+            <div class="copyright">
+                <p>&copy; <span id="current-year">2026</span> <span data-key="copy-text">فندق رويال فاملي. جميع الحقوق محفوظة. تم التطوير بلمسات فاخرة.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
